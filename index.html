@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<head>
+  <meta charset="UTF-8">
+  <title>Drawing App</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="toolbar">
+    <button id="draw" class="active">D</button>
+    <button id="erase">E</button>
+    <button id="undo">↺</button>
+    <button id="clean">C</button>
+    <button id="stamp">S</button>
+  </div>
+
+  <div class="main">
+    <div class="controls">
+      <label>min <input type="range" id="size" min="1" max="50" value="5"> max</label>
+      <input type="color" id="color" value="#000000">
+    </div>
+    <canvas id="canvas" width="800" height="500"></canvas>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
